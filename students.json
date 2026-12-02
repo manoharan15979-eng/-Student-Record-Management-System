@@ -1,0 +1,26 @@
+[
+    {
+        "id": "101",
+        "name": "Arun Kumar",
+        "age": 20,
+        "department": "Computer Science",
+        "email": "arun@gmail.com",
+        "phone": "9876543210"
+    },
+    {
+        "id": "102",
+        "name": "Priya",
+        "age": 21,
+        "department": "Information Technology",
+        "email": "priya@gmail.com",
+        "phone": "9876543211"
+    },
+    {
+        "id": "22",
+        "name": "Deena",
+        "age": 21,
+        "department": "AIML",
+        "email": "deena@gmail.com",
+        "phone": "6382097752"
+    }
+]
